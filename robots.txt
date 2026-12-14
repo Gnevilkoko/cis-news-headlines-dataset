@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gnevilkoko.github.io/cis-news-today/sitemap.xml

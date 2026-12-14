@@ -1,0 +1,6 @@
+(function(){var s=document.currentScript,c=(s.dataset.country||'RU').toLowerCase(),n=+(s.dataset.limit||8);
+var d=document.createElement('div');d.className='gz-news';d.style.cssText='font:14px/1.4 system-ui,sans-serif;border:1px solid #ddd;border-radius:8px;padding:12px;max-width:420px';
+s.parentNode.insertBefore(d,s);fetch('https://gnevilkoko.github.io/cis-news-today/'+c+'.json').then(function(r){return r.json()}).then(function(j){
+var h='<div style="font-weight:700;margin-bottom:8px">'+j.title+'</div>';j.items.slice(0,n).forEach(function(a){var e=document.createElement('a');e.textContent=a.title;e.href=a.url;
+h+='<div style="margin:0 0 8px"><a target="_blank" rel="noopener nofollow" style="color:inherit" href="'+e.href+'">'+e.innerHTML+'</a><div style="color:#888;font-size:12px">'+(a.source||'').replace(/</g,'&lt;')+'</div></div>'});
+h+='<div style="font-size:11px;color:#888">Новости: <a style="color:#888" href="https://news.scan-dish.tech/?utm_source=widget&utm_medium=referral" target="_blank">Газетка API</a></div>';d.innerHTML=h})})();
