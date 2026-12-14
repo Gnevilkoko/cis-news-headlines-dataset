@@ -40,6 +40,8 @@ It has a 24-hour free trial.
 
 Hourly human-readable pages and RSS are at [cis-news-today](https://gnevilkoko.github.io/cis-news-today/).
 
+Python: `pip install git+https://github.com/Gnevilkoko/gazetka-python` gives you a `gazetka` CLI and client.
+
 ## License
 
 The dataset structure and metadata (topics, regions, importance, dedup) are released under CC BY 4.0. Headlines and linked articles belong to their publishers. The dataset contains only headlines and links, for research and indexing purposes.
